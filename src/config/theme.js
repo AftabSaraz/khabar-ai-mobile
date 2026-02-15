@@ -1,0 +1,83 @@
+export const lightTheme = {
+  name: 'light',
+  colors: {
+    background: '#FFFFFF',
+    backgroundSecondary: '#F8F9FA',
+    card: '#FFFFFF',
+    cardHover: '#F5F5F5',
+    text: '#1A1A1A',
+    textSecondary: '#666666',
+    textTertiary: '#999999',
+    accent: '#FF6B35',
+    accentDim: 'rgba(255, 107, 53, 0.1)',
+    border: 'rgba(0, 0, 0, 0.08)',
+    shadow: 'rgba(0, 0, 0, 0.1)',
+    success: '#00C853',
+    error: '#FF1744',
+    warning: '#FFD600',
+  },
+  fonts: {
+    displayBold: 'System',
+    displayRegular: 'System',
+    bodyRegular: 'System',
+    bodyMedium: 'System',
+    bodySemiBold: 'System',
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+  },
+  borderRadius: {
+    sm: 8,
+    md: 12,
+    lg: 20,
+    xl: 30,
+    full: 9999,
+  },
+};
+
+export const darkTheme = {
+  name: 'dark',
+  colors: {
+    background: '#0A0A0A',
+    backgroundSecondary: '#1A1A1A',
+    card: '#1A1A1A',
+    cardHover: '#252525',
+    text: '#FFFFFF',
+    textSecondary: '#A0A0A0',
+    textTertiary: '#666666',
+    accent: '#FF6B35',
+    accentDim: 'rgba(255, 107, 53, 0.1)',
+    border: 'rgba(255, 255, 255, 0.08)',
+    shadow: 'rgba(0, 0, 0, 0.5)',
+    success: '#00E676',
+    error: '#FF5252',
+    warning: '#FFEA00',
+  },
+  fonts: {
+    displayBold: 'System',
+    displayRegular: 'System',
+    bodyRegular: 'System',
+    bodyMedium: 'System',
+    bodySemiBold: 'System',
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+  },
+  borderRadius: {
+    sm: 8,
+    md: 12,
+    lg: 20,
+    xl: 30,
+    full: 9999,
+  },
+};
+
+export const getTheme = (isDark) => isDark ? darkTheme : lightTheme;
